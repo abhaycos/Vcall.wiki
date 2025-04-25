@@ -1,0 +1,2 @@
+# **Welcome to the Vcall wiki!A real-time video conferencing application built with the MERN stack (MongoDB, Express.js, React, Node.js). Enables seamless and secure video and audio communication.******
+## Building a robust and user-friendly video communication platform using the MERN stack. Current status reflects ongoing development of core video/audio functionalities and UI/UX enhancements.*
